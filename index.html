@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora Elegante - Floricultura Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-btn" data-theme="classic" aria-label="Tema Clássico">
+            <span class="theme-color" style="background: #d4a5a5;"></span>
+        </button>
+        <button class="theme-btn" data-theme="elegant" aria-label="Tema Elegante">
+            <span class="theme-color" style="background: #e8dcc8;"></span>
+        </button>
+        <button class="theme-btn" data-theme="modern" aria-label="Tema Moderno">
+            <span class="theme-color" style="background: #1a1a1a;"></span>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <h1 class="logo-text">Flora Elegante</h1>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <a href="#contact" class="btn-primary">Agendar Consulta</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Elegância natural em cada arranjo</h2>
+            <p class="hero-subtitle">Transformamos momentos especiais em memórias inesquecíveis através da arte floral</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">Explorar Coleção</a>
+                <a href="#about" class="btn-secondary">Nossa História</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="./img/bsnner-flores.jpg" alt="Arranjo floral elegante">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Sobre Nós</span>
+                    <h2 class="section-title">Dedicados à criatividade, cultura e crescimento</h2>
+                    <p>A Flora Elegante é um espaço onde a natureza encontra o design sofisticado. Criamos arranjos florais que contam histórias e expressam emoções.</p>
+                    <p>Nossa missão é trazer beleza e significado para cada ocasião, combinando técnicas tradicionais com visão contemporânea.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Anos de experiência</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Clientes satisfeitos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Flores frescas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="./img/florista-europeia-com-avental-verde-fazendo-arranjos-de-flores.jpg" alt="Florista trabalhando">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nossos Produtos</span>
+                <h2 class="section-title">Coleção Premium</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./img/lindo-buque-de-rosas-dentro-de-casa.jpg" alt="Buquê de Rosas">
+                        <div class="product-overlay">
+                            <button class="btn-view">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Buquê Clássico</h3>
+                        <p>Rosas premium em arranjo elegante</p>
+                        <span class="product-price">A partir de R$ 180</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./img/lindas-flores-rosa-exoticas.jpg" alt="Orquídeas">
+                        <div class="product-overlay">
+                            <button class="btn-view">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Orquídeas Exóticas</h3>
+                        <p>Sofisticação em cada pétala</p>
+                        <span class="product-price">A partir de R$ 250</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./img/noiva-segurando-seu-buque-de-casamento.jpg" alt="Arranjo para Casamento">
+                        <div class="product-overlay">
+                            <button class="btn-view">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Coleção Nupcial</h3>
+                        <p>Perfeição para o seu grande dia</p>
+                        <span class="product-price">Sob consulta</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./img/mulher-sorridente-de-vista-frontal-segurando-flores.jpg" alt="Arranjo Corporativo">
+                        <div class="product-overlay">
+                            <button class="btn-view">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arranjos Corporativos</h3>
+                        <p>Elegância para ambientes profissionais</p>
+                        <span class="product-price">A partir de R$ 320</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nossos Serviços</span>
+                <h2 class="section-title">Como podemos ajudar</h2>
+            </div>
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-number">1</div>
+                    <div class="service-content">
+                        <h3>Eventos Especiais</h3>
+                        <p>Decoração floral completa para casamentos, aniversários e celebrações corporativas</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-number">2</div>
+                    <div class="service-content">
+                        <h3>Assinatura Mensal</h3>
+                        <p>Receba arranjos frescos semanalmente ou mensalmente em sua casa ou escritório</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-number">3</div>
+                    <div class="service-content">
+                        <h3>Consultoria Floral</h3>
+                        <p>Orientação personalizada para escolher as flores perfeitas para cada ocasião</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-number">4</div>
+                    <div class="service-content">
+                        <h3>Entrega Express</h3>
+                        <p>Entrega no mesmo dia para pedidos realizados até às 14h</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label">Contato</span>
+                    <h2 class="section-title">Vamos criar algo especial juntos</h2>
+                    <p>Entre em contato conosco para discutir suas necessidades florais. Nossa equipe está pronta para transformar sua visão em realidade.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <h4>Telefone</h4>
+                            <p>(11) 98765-4321</p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Email</h4>
+                            <p>contato@floraelegante.com.br</p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Endereço</h4>
+                            <p>Rua das Flores, 123<br>São Paulo - SP</p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>Horário</h4>
+                            <p>Seg - Sex: 9h às 19h<br>Sáb: 9h às 15h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Nome</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Sobrenome</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Flora Elegante</h3>
+                    <p>Criando momentos memoráveis através da arte floral desde 2009.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#products">Produtos</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>contato@floraelegante.com.br</li>
+                        <li>(11) 98765-4321</li>
+                        <li>Rua das Flores, 123</li>
+                        <li>São Paulo - SP</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba novidades e ofertas especiais</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn-primary">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Flora Elegante. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
