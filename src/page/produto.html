@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buquê Clássico - Flora Elegante</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/produto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-btn" data-theme="classic" aria-label="Tema Clássico">
+            <span class="theme-color" style="background: #d4a5a5;"></span>
+        </button>
+        <button class="theme-btn" data-theme="elegant" aria-label="Tema Elegante">
+            <span class="theme-color" style="background: #e8dcc8;"></span>
+        </button>
+        <button class="theme-btn" data-theme="modern" aria-label="Tema Moderno">
+            <span class="theme-color" style="background: #1a1a1a;"></span>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <h1 class="logo-text">Flora Elegante</h1>
+                </a>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Início</a></li>
+                <li><a href="index.html#about">Sobre</a></li>
+                <li><a href="index.html#products">Produtos</a></li>
+                <li><a href="index.html#services">Serviços</a></li>
+                <li><a href="index.html#contact">Contato</a></li>
+            </ul>
+            <a href="index.html#contact" class="btn-primary">Agendar Consulta</a>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Início</a>
+            <span>/</span>
+            <a href="index.html#products">Produtos</a>
+            <span>/</span>
+            <span>Buquê Clássico</span>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-layout">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="mainImage" src="/placeholder.svg?height=600&width=600" alt="Buquê Clássico">
+                    </div>
+                    <div class="thumbnail-gallery">
+                        <button class="thumbnail active" data-image="/placeholder.svg?height=600&width=600">
+                            <img src="/placeholder.svg?height=150&width=150" alt="Vista 1">
+                        </button>
+                        <button class="thumbnail" data-image="/placeholder.svg?height=600&width=600">
+                            <img src="/placeholder.svg?height=150&width=150" alt="Vista 2">
+                        </button>
+                        <button class="thumbnail" data-image="/placeholder.svg?height=600&width=600">
+                            <img src="/placeholder.svg?height=150&width=150" alt="Vista 3">
+                        </button>
+                        <button class="thumbnail" data-image="/placeholder.svg?height=600&width=600">
+                            <img src="/placeholder.svg?height=150&width=150" alt="Vista 4">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-detail">
+                    <span class="product-category">Buquês Premium</span>
+                    <h1 class="product-title">Buquê Clássico de Rosas</h1>
+                    
+                    <div class="product-rating">
+                        <div class="stars">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                        <span class="rating-text">(127 avaliações)</span>
+                    </div>
+
+                    <p class="product-description">
+                        Um arranjo atemporal de rosas premium cuidadosamente selecionadas. Cada flor é escolhida pela sua beleza excepcional e frescor, criando um buquê que expressa elegância e sofisticação. Perfeito para declarações de amor, aniversários ou simplesmente para alegrar o dia de alguém especial.
+                    </p>
+
+                    <div class="product-features">
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                            <span>12-24 rosas premium</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <span>Entrega no mesmo dia</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                            <span>Garantia de frescor</span>
+                        </div>
+                    </div>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Tamanho</label>
+                            <div class="size-options">
+                                <button class="size-btn" data-size="pequeno" data-price="180">
+                                    Pequeno<br><span>12 rosas</span>
+                                </button>
+                                <button class="size-btn active" data-size="medio" data-price="280">
+                                    Médio<br><span>18 rosas</span>
+                                </button>
+                                <button class="size-btn" data-size="grande" data-price="380">
+                                    Grande<br><span>24 rosas</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>Cor</label>
+                            <div class="color-options">
+                                <button class="color-btn active" data-color="vermelho" style="background: #c41e3a;" aria-label="Vermelho"></button>
+                                <button class="color-btn" data-color="rosa" style="background: #ffc0cb;" aria-label="Rosa"></button>
+                                <button class="color-btn" data-color="branco" style="background: #ffffff; border: 1px solid #e5e5e5;" aria-label="Branco"></button>
+                                <button class="color-btn" data-color="amarelo" style="background: #ffd700;" aria-label="Amarelo"></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-price-section">
+                        <span class="price-label">Preço</span>
+                        <span class="product-price-large" id="productPrice">R$ 280,00</span>
+                    </div>
+
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="decreaseQty" aria-label="Diminuir quantidade">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+                            <button class="qty-btn" id="increaseQty" aria-label="Aumentar quantidade">+</button>
+                        </div>
+                        <button class="btn-add-cart">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="9" cy="21" r="1"/>
+                                <circle cx="20" cy="21" r="1"/>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                            </svg>
+                            Adicionar ao Carrinho
+                        </button>
+                        <button class="btn-favorite" aria-label="Adicionar aos favoritos">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">SKU:</span>
+                            <span>BC-001</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Categoria:</span>
+                            <span>Buquês, Rosas</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Disponibilidade:</span>
+                            <span class="in-stock">Em estoque</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="description">Descrição</button>
+                <button class="tab-btn" data-tab="care">Cuidados</button>
+                <button class="tab-btn" data-tab="delivery">Entrega</button>
+                <button class="tab-btn" data-tab="reviews">Avaliações (127)</button>
+            </div>
+
+            <div class="tabs-content">
+                <div class="tab-panel active" id="description">
+                    <h3>Sobre o Produto</h3>
+                    <p>Nosso Buquê Clássico de Rosas é uma expressão atemporal de elegância e romance. Cada rosa é cuidadosamente selecionada em nossa parceria com os melhores cultivadores, garantindo flores de qualidade excepcional que duram mais tempo.</p>
+                    <p>O arranjo é montado por nossos floristas especializados, que dedicam atenção especial a cada detalhe, desde a seleção das flores até o acabamento final com folhagens complementares e embalagem premium.</p>
+                    <h4>Inclui:</h4>
+                    <ul>
+                        <li>Rosas premium de primeira qualidade</li>
+                        <li>Folhagens complementares selecionadas</li>
+                        <li>Embalagem elegante em papel kraft premium</li>
+                        <li>Cartão personalizado com sua mensagem</li>
+                        <li>Sachê de conservante floral</li>
+                    </ul>
+                </div>
+
+                <div class="tab-panel" id="care">
+                    <h3>Cuidados com suas Flores</h3>
+                    <p>Para garantir que seu buquê permaneça fresco e bonito por mais tempo, siga estas recomendações:</p>
+                    <ol>
+                        <li><strong>Corte as hastes:</strong> Ao receber, corte 2-3cm das hastes em ângulo de 45° com uma tesoura afiada.</li>
+                        <li><strong>Água fresca:</strong> Use água limpa e fresca, trocando-a a cada 2 dias.</li>
+                        <li><strong>Conservante:</strong> Adicione o sachê de conservante fornecido à água.</li>
+                        <li><strong>Localização:</strong> Mantenha longe de luz solar direta, correntes de ar e frutas maduras.</li>
+                        <li><strong>Temperatura:</strong> Ambiente fresco (18-22°C) é ideal para prolongar a vida das flores.</li>
+                        <li><strong>Limpeza:</strong> Remova folhas que fiquem abaixo da linha d'água.</li>
+                    </ol>
+                    <p>Com os cuidados adequados, suas rosas podem durar de 7 a 14 dias.</p>
+                </div>
+
+                <div class="tab-panel" id="delivery">
+                    <h3>Informações de Entrega</h3>
+                    <p>Oferecemos diversas opções de entrega para garantir que suas flores cheguem no momento perfeito:</p>
+                    <h4>Entrega no Mesmo Dia</h4>
+                    <p>Pedidos realizados até às 14h podem ser entregues no mesmo dia. Disponível para a região metropolitana.</p>
+                    <h4>Entrega Agendada</h4>
+                    <p>Escolha a data e horário específicos para a entrega. Ideal para ocasiões especiais.</p>
+                    <h4>Retirada na Loja</h4>
+                    <p>Retire seu pedido em nossa loja sem custo adicional. Disponível em até 2 horas após a confirmação.</p>
+                    <h4>Áreas de Entrega</h4>
+                    <p>Atendemos toda a região metropolitana de São Paulo. Para outras localidades, consulte disponibilidade pelo telefone (11) 98765-4321.</p>
+                    <h4>Taxas de Entrega</h4>
+                    <ul>
+                        <li>Até 5km: R$ 15,00</li>
+                        <li>5-10km: R$ 25,00</li>
+                        <li>10-20km: R$ 35,00</li>
+                        <li>Acima de 20km: Sob consulta</li>
+                    </ul>
+                </div>
+
+                <div class="tab-panel" id="reviews">
+                    <h3>Avaliações dos Clientes</h3>
+                    <div class="reviews-summary">
+                        <div class="rating-overview">
+                            <div class="rating-number">5.0</div>
+                            <div class="stars-large">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                            <p>Baseado em 127 avaliações</p>
+                        </div>
+                    </div>
+
+                    <div class="reviews-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>Maria Silva</strong>
+                                    <div class="stars">
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                    </div>
+                                </div>
+                                <span class="review-date">15/03/2025</span>
+                            </div>
+                            <p class="review-text">Flores lindíssimas! Chegaram frescas e bem embaladas. Minha mãe adorou o presente. Com certeza voltarei a comprar.</p>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>João Santos</strong>
+                                    <div class="stars">
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                    </div>
+                                </div>
+                                <span class="review-date">10/03/2025</span>
+                            </div>
+                            <p class="review-text">Excelente qualidade e entrega pontual. As rosas duraram quase duas semanas! Recomendo muito.</p>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>Ana Paula</strong>
+                                    <div class="stars">
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                        <span class="star filled">★</span>
+                                    </div>
+                                </div>
+                                <span class="review-date">05/03/2025</span>
+                            </div>
+                            <p class="review-text">Perfeito para o aniversário da minha esposa. O arranjo é ainda mais bonito pessoalmente. Atendimento impecável!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">Produtos Relacionados</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=400&width=350" alt="Buquê de Rosas Rosa">
+                        <div class="product-overlay">
+                            <a href="produto.html" class="btn-view">Ver Detalhes</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Buquê Romântico</h3>
+                        <p>Rosas rosa em arranjo delicado</p>
+                        <span class="product-price">A partir de R$ 180</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=400&width=350" alt="Orquídeas Brancas">
+                        <div class="product-overlay">
+                            <a href="produto.html" class="btn-view">Ver Detalhes</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Orquídeas Premium</h3>
+                        <p>Elegância em branco puro</p>
+                        <span class="product-price">A partir de R$ 250</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=400&width=350" alt="Buquê Misto">
+                        <div class="product-overlay">
+                            <a href="produto.html" class="btn-view">Ver Detalhes</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Buquê Primavera</h3>
+                        <p>Mix de flores da estação</p>
+                        <span class="product-price">A partir de R$ 220</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=400&width=350" alt="Arranjo Luxo">
+                        <div class="product-overlay">
+                            <a href="produto.html" class="btn-view">Ver Detalhes</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arranjo Luxo</h3>
+                        <p>Sofisticação premium</p>
+                        <span class="product-price">A partir de R$ 450</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Flora Elegante</h3>
+                    <p>Criando momentos memoráveis através da arte floral desde 2009.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html#home">Início</a></li>
+                        <li><a href="index.html#about">Sobre</a></li>
+                        <li><a href="index.html#products">Produtos</a></li>
+                        <li><a href="index.html#services">Serviços</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>contato@floraelegante.com.br</li>
+                        <li>(11) 98765-4321</li>
+                        <li>Rua das Flores, 123</li>
+                        <li>São Paulo - SP</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba novidades e ofertas especiais</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit" class="btn-primary">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Flora Elegante. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/produto.js"></script>
+</body>
+</html>
