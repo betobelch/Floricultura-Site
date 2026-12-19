@@ -1,133 +1,82 @@
-# 🌸 Floricultura Elegante
+<div align="center">
 
-Site moderno e sofisticado para floricultura com sistema de temas personalizáveis.
+# Flora Elegante · Site de floricultura
 
-## ✨ Características
+**Site de uma floricultura premium fictícia com catálogo, página de produto, três temas de cor que o visitante escolhe e formulário de contato.**
 
-- **Sistema de Temas Dinâmico**: 3 temas pré-configurados (Clássico, Elegante, Moderno)
-- **Design Responsivo**: Adaptável para desktop, tablet e mobile
-- **Cores Formais**: Paleta sofisticada com verde floresta, rosa suave e tons neutros
-- **Tipografia Elegante**: Combinação de Cormorant Garamond e Inter
-- **Animações Suaves**: Transições e efeitos hover refinados
-- **Formulário de Contato**: Sistema completo com validação
-- **Newsletter**: Seção de inscrição integrada
-- **Performance**: HTML, CSS e JavaScript puro (sem frameworks)
+[![Demo ao vivo](https://img.shields.io/badge/demo-ao%20vivo-2D5016?style=flat-square)](https://betobelch.github.io/Floricultura-Site/)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=flat-square)](LICENSE)
 
-## 🎨 Temas Disponíveis
+🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-### Tema Clássico (Padrão)
-- Verde floresta (#2d5016)
-- Rosa suave (#d4a5a5)
-- Bege claro (#f5f1e8)
+</div>
 
-### Tema Elegante
-- Preto profundo (#1a1a1a)
-- Bege sofisticado (#c9b8a3)
-- Creme (#f8f6f3)
+![Página inicial da Flora Elegante: título "Elegância natural em cada arranjo", botões Explorar Coleção e Nossa História, foto de flores e o seletor de temas na lateral](docs/inicio.png)
 
-### Tema Moderno
-- Cinza escuro (#2c3e50)
-- Azul acinzentado (#7f8c8d)
-- Cinza claro (#ecf0f1)
+> Projeto de estudo (2025). A floricultura é fictícia.
 
-## 🚀 Como Usar
+## O problema
 
-1. **Abrir o site**:
-   - Abra o arquivo `index.html` em qualquer navegador moderno
-   - Ou use um servidor local como Live Server (VS Code)
+Floriculturas vendem um produto que entra pelos olhos, mas muitas ainda dependem só do Instagram ou de um catálogo em
+PDF. Falta um site que passe o mesmo cuidado do arranjo: fotos grandes, informação clara sobre tamanhos e entrega, e
+um caminho curto até o pedido ou o contato.
 
-2. **Trocar temas**:
-   - Clique nos botões circulares no lado direito da tela
-   - O tema escolhido será salvo automaticamente no navegador
+## A solução
 
-## 📁 Estrutura de Arquivos
+Um site de duas páginas, em HTML, CSS e JavaScript puro:
 
-\`\`\`
-floricultura-site/
-│
-├── index.html          # Estrutura HTML principal
-├── styles.css          # Estilos e sistema de temas
-├── script.js           # Funcionalidades interativas
-└── README.md           # Documentação
-\`\`\`
+- **Página inicial** com apresentação, sobre, coleção de produtos, serviços (eventos, assinatura mensal, consultoria floral, entrega expressa), contato e newsletter.
+- **Página de produto** com galeria de fotos, escolha de tamanho (o preço muda junto), cor, quantidade, favorito e abas de descrição, cuidados, entrega e avaliações.
+- **Três temas de cor** (clássico verde-floresta, elegante preto e bege, moderno cinza-azulado), trocados pelos botões na lateral e lembrados pelo navegador.
+- **Layout responsivo** com menu mobile, tipografia Cormorant Garamond com Inter e animações suaves.
 
-## 🎨 Personalizar Temas
+![Página de produto do Buquê Clássico de Rosas, com foto grande, avaliações, descrição e diferenciais](docs/produto.png)
 
-### Adicionar um Novo Tema
+## Tecnologias
 
-1. Abra o arquivo `styles.css`
-2. Adicione um novo tema após os existentes:
+HTML semântico, CSS com variáveis (cada tema redefine as cores em `[data-theme]`), JavaScript puro e `localStorage`
+para lembrar o tema. Sem frameworks nem build.
 
-\`\`\`css
-[data-theme="seu-tema"] {
-  --primary: #sua-cor-primaria;
-  --secondary: #sua-cor-secundaria;
-  --accent: #sua-cor-destaque;
-  --background: #sua-cor-fundo;
-  --surface: #sua-cor-superficie;
-  --text: #sua-cor-texto;
-  --text-light: #sua-cor-texto-claro;
-}
-\`\`\`
+## Resultado
 
-3. Abra o arquivo `script.js`
-4. Adicione o botão do novo tema na função `createThemeButtons()`:
+- **Demo no ar** em [betobelch.github.io/Floricultura-Site](https://betobelch.github.io/Floricultura-Site/).
+- **Sem erros e sem links quebrados:** as duas páginas foram conferidas no navegador. A página de produto tinha imagens de placeholder que não carregavam, um erro de JavaScript que travava o menu e links para a página inicial que não funcionavam; tudo foi corrigido.
+- **Personalização sem recarregar:** o visitante troca o tema e a escolha continua na próxima visita.
 
-\`\`\`javascript
-{ name: 'seu-tema', color: '#sua-cor-primaria', label: 'Seu Tema' }
-\`\`\`
+## Como rodar
 
-### Modificar Tema Existente
+Abra `index.html` no navegador ou use um servidor local (por exemplo, Live Server no VS Code). Não há dependências.
 
-Edite as variáveis CSS em `styles.css` dentro do seletor `[data-theme="nome-do-tema"]`.
+### Criar um tema novo
 
-## 🛠️ Tecnologias
+Em `src/css/styles.css`, copie um bloco `[data-theme="..."]`, troque as cores e adicione um botão com o mesmo
+`data-theme` no seletor de temas do `index.html`.
 
-- **HTML5**: Estrutura semântica
-- **CSS3**: Variáveis CSS, Flexbox, Grid, Animações
-- **JavaScript ES6+**: Manipulação DOM, LocalStorage
-- **Google Fonts**: Cormorant Garamond, Inter
+## Estrutura
 
-## 📱 Seções do Site
+```
+index.html              página inicial
+src/
+  page/produto.html     página de produto
+  css/styles.css        estilos gerais e temas
+  css/produto.css       estilos da página de produto
+  js/script.js          temas, menu mobile, rolagem e formulários
+  js/produto.js         galeria, tamanho, cor, quantidade e abas
+  assets/img/           fotos
+docs/                   capturas de tela
+```
 
-1. **Hero**: Banner principal com call-to-action
-2. **Sobre**: Informações da floricultura com estatísticas
-3. **Produtos**: Galeria de arranjos florais
-4. **Serviços**: Lista de serviços oferecidos
-5. **Contato**: Formulário completo com validação
-6. **Footer**: Newsletter e informações de contato
+## Licença
 
-## 🎯 Funcionalidades JavaScript
-
-- **Troca de Temas**: Sistema dinâmico com persistência
-- **Menu Mobile**: Navegação responsiva
-- **Scroll Suave**: Navegação entre seções
-- **Validação de Formulário**: Verificação de campos
-- **Animações de Scroll**: Elementos aparecem ao rolar a página
-- **LocalStorage**: Salva preferências do usuário
-
-## 🌐 Compatibilidade
-
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
-
-## 📝 Licença
-
-Este projeto é de código aberto e está disponível para uso pessoal e comercial.
-
-## 💡 Dicas de Personalização
-
-- **Imagens**: Substitua os placeholders em `src="/placeholder.svg..."` por suas próprias imagens
-- **Textos**: Edite o conteúdo diretamente no `index.html`
-- **Cores**: Use o sistema de temas para manter consistência visual
-- **Fontes**: Troque as fontes no `<head>` do HTML e nas variáveis CSS
-
-## 🤝 Suporte
-
-Para dúvidas ou sugestões, entre em contato através do formulário no site.
+Código sob a [licença MIT](LICENSE). As fotos são de bancos de imagens e servem só para demonstração.
 
 ---
 
-Desenvolvido com 🌹 para floriculturias que valorizam elegância e sofisticação.
+<div align="center">
+
+Feito por **Roberto Belchior** · [Bit & Traço](https://any.bittracos.workers.dev)
+
+</div>

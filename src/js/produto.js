@@ -70,7 +70,7 @@ addToCartBtn.addEventListener("click", () => {
   const selectedColor = document.querySelector(".color-btn.active").getAttribute("data-color")
   const quantity = quantityInput.value
 
-  console.log("[v0] Produto adicionado ao carrinho:", {
+  console.log("Produto adicionado ao carrinho:", {
     produto: "Buquê Clássico",
     tamanho: selectedSize,
     cor: selectedColor,
@@ -104,9 +104,9 @@ favoriteBtn.addEventListener("click", () => {
   favoriteBtn.classList.toggle("active")
 
   if (favoriteBtn.classList.contains("active")) {
-    console.log("[v0] Produto adicionado aos favoritos")
+    console.log("Produto adicionado aos favoritos")
   } else {
-    console.log("[v0] Produto removido dos favoritos")
+    console.log("Produto removido dos favoritos")
   }
 })
 

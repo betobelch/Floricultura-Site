@@ -628,3 +628,9 @@
     font-size: 0.75rem;
   }
 }
+
+/* Logo como link de volta para a página inicial */
+.nav-logo a {
+  color: inherit;
+  text-decoration: none;
+}

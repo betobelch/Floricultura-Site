@@ -30,7 +30,7 @@ function updateActiveTheme(theme) {
 const menuToggle = document.querySelector(".menu-toggle")
 const navMenu = document.querySelector(".nav-menu")
 
-menuToggle.addEventListener("click", () => {
+if (menuToggle && navMenu) menuToggle.addEventListener("click", () => {
   navMenu.classList.toggle("active")
 
   // Animate hamburger menu
@@ -49,6 +49,7 @@ menuToggle.addEventListener("click", () => {
 // Close menu when clicking on a link
 document.querySelectorAll(".nav-menu a").forEach((link) => {
   link.addEventListener("click", () => {
+    if (!navMenu || !menuToggle) return
     navMenu.classList.remove("active")
     const spans = menuToggle.querySelectorAll("span")
     spans[0].style.transform = "none"
@@ -75,26 +76,23 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
 const contactForm = document.querySelector(".contact-form")
 const newsletterForm = document.querySelector(".newsletter-form")
 
-contactForm.addEventListener("submit", (e) => {
+// script.js também é carregado na página de produto, que não tem estes formulários.
+if (contactForm) contactForm.addEventListener("submit", (e) => {
   e.preventDefault()
 
   // Get form data
   const formData = new FormData(contactForm)
   const data = Object.fromEntries(formData)
 
-  console.log("[v0] Form submitted:", data)
-
   // Show success message
   alert("Obrigado pelo contato! Responderemos em breve.")
   contactForm.reset()
 })
 
-newsletterForm.addEventListener("submit", (e) => {
+if (newsletterForm) newsletterForm.addEventListener("submit", (e) => {
   e.preventDefault()
 
   const email = newsletterForm.querySelector('input[type="email"]').value
-
-  console.log("[v0] Newsletter subscription:", email)
 
   alert("Obrigado por se inscrever em nossa newsletter!")
   newsletterForm.reset()
